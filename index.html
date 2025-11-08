@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Movello — Premium Moving & Transport</title>
+  <meta name="description" content="Movello provides premium moving and transport services across the Costa Blanca. Online quote with photos, professional drivers, quality-first service."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="logo">
+          <img src="assets/logo.svg" alt="Movello logo" width="44" height="44"/>
+        </span>
+        <div class="wordmark">Movello</div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#services" class="muted">Services</a></li>
+          <li><a href="#areas" class="muted">Areas</a></li>
+          <li><a href="#contact" class="muted">Contact</a></li>
+          <li>
+            <select id="lang" class="lang">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+          </li>
+          <li><a id="navQuote" class="btn primary" href="#">Request a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="grid cols-2" style="align-items:center">
+        <div>
+          <div class="chip">Benidorm • Albir • La Nucía • Altea • Villajoyosa</div>
+          <h1 class="hero-title">Premium Moving & Transport</h1>
+          <p class="hero-sub">Reliable, careful, professional. Online quotes with photos. Quality-first service.</p>
+          <div class="hero-ctas">
+            <a id="ctaQuote" class="btn ghost" href="#">Get Online Quote</a>
+          </div>
+        </div>
+        <div>
+          <div class="card illo">
+            <img src="assets/van-illustration.svg" width="220" height="140"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>What we do</h2>
+      <p class="muted">Local moves, business deliveries, furniture transport and more — handled with care.</p>
+      <div class="grid cols-3" style="margin-top:14px">
+        <div class="card"><h3>Local Moves</h3><p class="muted">Studio to 2-bed moves across the Costa Blanca.</p></div>
+        <div class="card"><h3>Furniture Delivery</h3><p class="muted">Store-to-home or marketplace pickups. Two-person carry available.</p></div>
+        <div class="card"><h3>Business Courier</h3><p class="muted">Reliable delivery support for hotels, offices and retailers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="section">
+    <div class="container">
+      <h2>Service areas</h2>
+      <div class="areas" style="margin-top:10px">
+        <span class="pill">Benidorm</span>
+        <span class="pill">Albir</span>
+        <span class="pill">La Nucía</span>
+        <span class="pill">Altea</span>
+        <span class="pill">Villajoyosa</span>
+        <span class="pill">Alfaz del Pi</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <div style="flex:1;min-width:220px">
+          <div class="cta-title">Ready to move?</div>
+          <div class="muted">Send details and photos — we quote accurately first time.</div>
+        </div>
+        <div class="cta-actions">
+          <a id="ctaQuote2" class="btn primary" href="#">Online Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="grid cols-2" style="margin-top:10px;align-items:start">
+        <form id="quoteForm" class="card">
+          <div class="row cols-2">
+            <div>
+              <label>Name</label>
+              <input name="name" required placeholder="Your name" />
+            </div>
+            <div>
+              <label>Email</label>
+              <input name="email" type="email" required placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="row cols-2">
+            <div>
+              <label>Pickup</label>
+              <input name="from" placeholder="Street, town" />
+            </div>
+            <div>
+              <label>Dropoff</label>
+              <input name="to" placeholder="Street, town" />
+            </div>
+          </div>
+          <div>
+            <label>Details</label>
+            <textarea name="details" rows="4" placeholder="What are we moving? Any stairs or access notes?"></textarea>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:10px">
+            <button type="submit" class="btn primary">Send</button>
+          </div>
+          <div id="formMsg" class="muted" style="margin-top:8px"></div>
+        </form>
+        <div class="card">
+          <h3>Business details</h3>
+          <p class="muted">Email: hello@movello.app</p>
+          <p class="muted">Registered in Spain</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© <span id="y"></span> Movello</div>
+      <div class="muted">Privacy • Terms • Cookies</div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
